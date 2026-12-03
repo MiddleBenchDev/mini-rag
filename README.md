@@ -102,7 +102,7 @@ Open [http://localhost:5173](http://localhost:5173). Upload documents and start 
 
 ## Live demo
 
-Deployed at: `[LIVE_URL_PLACEHOLDER]`
+Deployed at: [https://rag-by-mbd.netlify.app/](https://rag-by-mbd.netlify.app/)
 
 ## Keys and secrets summary
 
